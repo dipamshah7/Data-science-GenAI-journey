@@ -1,0 +1,40 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+venv_*/
+venv_portfolio-intelligence-agent/
+
+# Secrets & Environment Variables
+.env
+.env.*
+!.env.example
+secrets/*
+!secrets/.gitkeep
+*service_account*.json
+*.pem
+*.key
+
+# Personal Financial Data
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+*.xlsx
+*.xls
+*.csv
+*.pdf
+*.parquet
+
+# Python & IDE Artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+.env
+secrets/
+data/raw/
+venv_portfolio-intelligence-agent/
+__pycache__/
+*.pyc

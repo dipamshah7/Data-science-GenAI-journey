@@ -39,3 +39,9 @@ Thumbs.db
 
 # --- IDE ---
 .idea/
+.env
+secrets/
+data/raw/
+venv_portfolio-intelligence-agent/
+__pycache__/
+*.pyc
